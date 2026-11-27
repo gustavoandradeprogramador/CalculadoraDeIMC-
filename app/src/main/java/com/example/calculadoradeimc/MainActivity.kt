@@ -1,6 +1,8 @@
 package com.example.calculadoradeimc
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -16,5 +18,12 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        findViewById<android.widget.Button>(R.id.btn_Iniciar).setOnClickListener {
+            val intent = Intent(this, pagina_de_dados::class.java)
+            startActivity(intent)
+        }
+
+
     }
 }
